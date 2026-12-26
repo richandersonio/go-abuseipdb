@@ -9,7 +9,7 @@ read and follow the active required
 through RioKM:
 
 ```sh
-riokm document show riokm/01a19408-563c-76b1-ab8e-6e1eb767397a
+riokm documents show riokm/01a19408-563c-76b1-ab8e-6e1eb767397a
 ```
 
 Use this repository's linked space, a configured RioKM home space, or run the
